@@ -1,0 +1,20 @@
+# Ignore Python virtual environments
+QAP-env/
+
+# Ignore Python envs
+venv/
+env/
+*.egg-info/
+__pycache__/
+*.pyc
+
+# Ignore data and embeddings
+RAG/embedded.txt
+*.sst
+*.wal
+
+# Ignore Milvus/etcd/docker volumes
+volumes/
+
+# Ignore OS files
+.DS_Store
